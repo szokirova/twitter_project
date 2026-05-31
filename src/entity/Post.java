@@ -16,6 +16,7 @@ public class Post {
         this.userId = userId;
     }
 
+
     public int getId() {
         return id;
     }
@@ -35,6 +36,7 @@ public class Post {
 
     public void setContent(String content) {
         this.content = content;
+
     }
 
     public int getUserId() {

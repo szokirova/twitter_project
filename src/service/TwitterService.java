@@ -115,7 +115,7 @@ public class TwitterService {
         List<Post> posts=repository.getAllPosts();
         for (Post post : posts) {
             if (!Objects.isNull(post)&&post.getId()==postId){
-             posts.set(postId,text);
+             post.setContent(text);
             }
         }
         return posts;
